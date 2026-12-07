@@ -6,7 +6,7 @@ usage() {
 Usage: $(basename "$0") -s <scheme> [options]
 
 Required:
-  -s, --scheme     Xcode scheme (e.g. ExamplePods, ExampleSPM, ExampleCarthage)
+  -s, --scheme     Xcode scheme (e.g. ExampleSPM, ExampleCarthage)
   -t, --team-id    Apple Developer Team ID
 
 Optional:
@@ -15,7 +15,7 @@ Optional:
   -v, --verbose    Print detailed build information
 
 Examples:
-  $(basename "$0") -s ExamplePods -t ABCDE12345
+  $(basename "$0") -s ExampleSPM -t ABCDE12345
   $(basename "$0") --scheme ExampleSPM --team-id ABCDE12345 --output ~/Desktop/ipa
   $(basename "$0") --scheme ExampleCarthage --team-id ABCDE12345 --method app-store-connect
 EOF
