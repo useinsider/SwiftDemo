@@ -21,8 +21,6 @@
 		21DA77BD2FBD2DA70066C187 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 21DA77A42FBD2D910066C187 /* WidgetKit.framework */; };
 		21DA77BE2FBD2DA70066C187 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 21DA77A62FBD2D910066C187 /* SwiftUI.framework */; };
 		21DA77C92FBD2DA80066C187 /* InsiderLiveActivitiesWidgetCarthageExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 21DA77BC2FBD2DA70066C187 /* InsiderLiveActivitiesWidgetCarthageExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
-		21DA77D42FBD2DBC0066C187 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 21DA77A42FBD2D910066C187 /* WidgetKit.framework */; };
-		21DA77D52FBD2DBC0066C187 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 21DA77A62FBD2D910066C187 /* SwiftUI.framework */; };
 		21DA86482FBDF9BD0066C187 /* InsiderGeofence.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 98AFD8992EC711AE00EDDD32 /* InsiderGeofence.xcframework */; };
 		21DA86492FBDF9BD0066C187 /* InsiderGeofence.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 98AFD8992EC711AE00EDDD32 /* InsiderGeofence.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		21DA864D2FBDF9BE0066C187 /* InsiderLiveActivities.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 21DA864B2FBDF9BE0066C187 /* InsiderLiveActivities.xcframework */; };
@@ -40,8 +38,6 @@
 		980385E02FB3810100632BF4 /* InsiderNotificationServiceCarthage.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 985C7E7D2EBE2C1F00FF5A6B /* InsiderNotificationServiceCarthage.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		980385E12FB3810100632BF4 /* InsiderNotificationContentCarthage.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 981B60052F6970F6000572AD /* InsiderNotificationContentCarthage.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		980385E42FB3810100632BF4 /* InsiderWebView.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 982907FF2ECCB1380042EBAB /* InsiderWebView.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		981B55712F681567000572AD /* UserNotifications.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 981B555A2F681530000572AD /* UserNotifications.framework */; };
-		981B55722F681567000572AD /* UserNotificationsUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 981B555C2F681531000572AD /* UserNotificationsUI.framework */; };
 		981B60062F6970F6000572AD /* UserNotifications.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 981B555A2F681530000572AD /* UserNotifications.framework */; };
 		981B60072F6970F6000572AD /* UserNotificationsUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 981B555C2F681531000572AD /* UserNotificationsUI.framework */; };
 		981B60112F6970F6000572AD /* InsiderNotificationContentCarthage.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 981B60052F6970F6000572AD /* InsiderNotificationContentCarthage.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
