@@ -23,7 +23,6 @@
 		21DA77C92FBD2DA80066C187 /* InsiderLiveActivitiesWidgetCarthageExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 21DA77BC2FBD2DA70066C187 /* InsiderLiveActivitiesWidgetCarthageExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		21DA77D42FBD2DBC0066C187 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 21DA77A42FBD2D910066C187 /* WidgetKit.framework */; };
 		21DA77D52FBD2DBC0066C187 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 21DA77A62FBD2D910066C187 /* SwiftUI.framework */; };
-		21DA77E02FBD2DBD0066C187 /* InsiderLiveActivitiesWidgetPodsExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 21DA77D32FBD2DBC0066C187 /* InsiderLiveActivitiesWidgetPodsExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		21DA86482FBDF9BD0066C187 /* InsiderGeofence.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 98AFD8992EC711AE00EDDD32 /* InsiderGeofence.xcframework */; };
 		21DA86492FBDF9BD0066C187 /* InsiderGeofence.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 98AFD8992EC711AE00EDDD32 /* InsiderGeofence.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		21DA864D2FBDF9BE0066C187 /* InsiderLiveActivities.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 21DA864B2FBDF9BE0066C187 /* InsiderLiveActivities.xcframework */; };
@@ -37,16 +36,12 @@
 		21DA89212FBDFBA50066C187 /* InsiderMobile in Frameworks */ = {isa = PBXBuildFile; productRef = 21DA89202FBDFBA50066C187 /* InsiderMobile */; };
 		21DA89232FBDFBA50066C187 /* InsiderMobileAdvancedNotification in Frameworks */ = {isa = PBXBuildFile; productRef = 21DA89222FBDFBA50066C187 /* InsiderMobileAdvancedNotification */; };
 		2C10E02509C044F388847184 /* InsiderMobile.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 21DA864C2FBDF9BE0066C187 /* InsiderMobile.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		922747160C3FC403F702E63E /* Pods_ExamplePods.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 066E9FB916C7CF290C274BF7 /* Pods_ExamplePods.framework */; };
-		9802E1AC2FB373CC00D8D81F /* InsiderNotificationContentPods.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 981B55702F681567000572AD /* InsiderNotificationContentPods.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
-		9802E1AD2FB373CC00D8D81F /* InsiderNotificationServicePods.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 985C7EDB2EBE321600FF5A6B /* InsiderNotificationServicePods.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		980385DB2FB3810100632BF4 /* InsiderWebView.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 982907FF2ECCB1380042EBAB /* InsiderWebView.xcframework */; };
 		980385E02FB3810100632BF4 /* InsiderNotificationServiceCarthage.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 985C7E7D2EBE2C1F00FF5A6B /* InsiderNotificationServiceCarthage.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		980385E12FB3810100632BF4 /* InsiderNotificationContentCarthage.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 981B60052F6970F6000572AD /* InsiderNotificationContentCarthage.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		980385E42FB3810100632BF4 /* InsiderWebView.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 982907FF2ECCB1380042EBAB /* InsiderWebView.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		981B55712F681567000572AD /* UserNotifications.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 981B555A2F681530000572AD /* UserNotifications.framework */; };
 		981B55722F681567000572AD /* UserNotificationsUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 981B555C2F681531000572AD /* UserNotificationsUI.framework */; };
-		981B557C2F681567000572AD /* InsiderNotificationContentPods.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 981B55702F681567000572AD /* InsiderNotificationContentPods.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		981B60062F6970F6000572AD /* UserNotifications.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 981B555A2F681530000572AD /* UserNotifications.framework */; };
 		981B60072F6970F6000572AD /* UserNotificationsUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 981B555C2F681531000572AD /* UserNotificationsUI.framework */; };
 		981B60112F6970F6000572AD /* InsiderNotificationContentCarthage.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 981B60052F6970F6000572AD /* InsiderNotificationContentCarthage.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
@@ -58,9 +53,7 @@
 		985C7E842EBE2C1F00FF5A6B /* InsiderNotificationServiceCarthage.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 985C7E7D2EBE2C1F00FF5A6B /* InsiderNotificationServiceCarthage.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		985C7E8B2EBE2C3B00FF5A6B /* InsiderMobileAdvancedNotification.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 985C7E8A2EBE2C3B00FF5A6B /* InsiderMobileAdvancedNotification.xcframework */; };
 		985C7E8C2EBE2C3B00FF5A6B /* InsiderMobileAdvancedNotification.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 985C7E8A2EBE2C3B00FF5A6B /* InsiderMobileAdvancedNotification.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		985C7EE22EBE321600FF5A6B /* InsiderNotificationServicePods.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 985C7EDB2EBE321600FF5A6B /* InsiderNotificationServicePods.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		985C7EF22EBE322B00FF5A6B /* InsiderNotificationServiceSPM.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 985C7EEB2EBE322B00FF5A6B /* InsiderNotificationServiceSPM.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
-		986A75AC6E455E31ABAA4180 /* Pods_InsiderNotificationServicePods.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4D12B2AC8FAAFFE8AECCCED0 /* Pods_InsiderNotificationServicePods.framework */; };
 		989E5B452FB3C7A0003FC974 /* InsiderMobileAdvancedNotification in Frameworks */ = {isa = PBXBuildFile; productRef = 989E5B3C2FB3C7A0003FC974 /* InsiderMobileAdvancedNotification */; };
 		989E5B462FB3C7A0003FC974 /* InsiderMobile in Frameworks */ = {isa = PBXBuildFile; productRef = 989E5B3B2FB3C7A0003FC974 /* InsiderMobile */; };
 		989E5B472FB3C7A0003FC974 /* InsiderWebView in Frameworks */ = {isa = PBXBuildFile; productRef = 989E5B3D2FB3C7A0003FC974 /* InsiderWebView */; };
@@ -72,10 +65,7 @@
 		989E5B512FB3C7A0003FC974 /* InsiderNotificationContentSPM.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 981B602A2F6979B1000572AD /* InsiderNotificationContentSPM.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		989E61C62FB3CA50003FC974 /* InsiderMobileAdvancedNotification.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 985C7E8A2EBE2C3B00FF5A6B /* InsiderMobileAdvancedNotification.xcframework */; };
 		989E61C72FB3CA50003FC974 /* InsiderMobileAdvancedNotification.xcframework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 985C7E8A2EBE2C3B00FF5A6B /* InsiderMobileAdvancedNotification.xcframework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		BD398E258666FABE2C3B5A32 /* Pods_InsiderLiveActivitiesWidgetPodsExtension.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 78FF43ED3BA5C2925B4820E4 /* Pods_InsiderLiveActivitiesWidgetPodsExtension.framework */; };
 		CD1006FF962A4F27B826B514 /* InsiderMobile.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 21DA864C2FBDF9BE0066C187 /* InsiderMobile.xcframework */; };
-		CD64D849EE0AF3AA0AFEE056 /* Pods_InsiderNotificationContentPods.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FDCF564AB7C8BDD70D5BEAF8 /* Pods_InsiderNotificationContentPods.framework */; };
-		D8B8208B577434FB69CAED16 /* Pods_ExampleWebViewPods.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A2D514E40A0DC325264312DA /* Pods_ExampleWebViewPods.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -93,33 +83,12 @@
 			remoteGlobalIDString = 21DA77BB2FBD2DA70066C187;
 			remoteInfo = InsiderLiveActivitiesWidgetCarthageExtension;
 		};
-		21DA77DE2FBD2DBD0066C187 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 985C7D682EBE24A100FF5A6B /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 21DA77D22FBD2DBC0066C187;
-			remoteInfo = InsiderLiveActivitiesWidgetPodsExtension;
-		};
 		6E6A14F61327C2E6BC4AD3C6 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 985C7D682EBE24A100FF5A6B /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 985C7DBB2EBE252400FF5A6B;
 			remoteInfo = ExampleSPM;
-		};
-		9802E1A32FB373CC00D8D81F /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 985C7D682EBE24A100FF5A6B /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 985C7EDA2EBE321600FF5A6B;
-			remoteInfo = InsiderNotificationService;
-		};
-		9802E1A52FB373CC00D8D81F /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 985C7D682EBE24A100FF5A6B /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 981B556F2F681567000572AD;
-			remoteInfo = InsiderNotificationContentPods;
 		};
 		980385D52FB3810100632BF4 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -134,13 +103,6 @@
 			proxyType = 1;
 			remoteGlobalIDString = 981B60042F6970F6000572AD;
 			remoteInfo = InsiderNotificationContentCarthage;
-		};
-		981B557A2F681567000572AD /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 985C7D682EBE24A100FF5A6B /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 981B556F2F681567000572AD;
-			remoteInfo = InsiderNotificationContentPods;
 		};
 		981B600F2F6970F6000572AD /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -162,13 +124,6 @@
 			proxyType = 1;
 			remoteGlobalIDString = 985C7E7C2EBE2C1F00FF5A6B;
 			remoteInfo = InsiderNotificationServiceCarthage;
-		};
-		985C7EE02EBE321600FF5A6B /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 985C7D682EBE24A100FF5A6B /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 985C7EDA2EBE321600FF5A6B;
-			remoteInfo = InsiderNotificationService;
 		};
 		985C7EF02EBE322B00FF5A6B /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -207,18 +162,6 @@
 			name = "Embed Frameworks";
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		9802E1AB2FB373CC00D8D81F /* Embed Foundation Extensions */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 13;
-			files = (
-				9802E1AC2FB373CC00D8D81F /* InsiderNotificationContentPods.appex in Embed Foundation Extensions */,
-				9802E1AD2FB373CC00D8D81F /* InsiderNotificationServicePods.appex in Embed Foundation Extensions */,
-			);
-			name = "Embed Foundation Extensions";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		980385DF2FB3810100632BF4 /* Embed Foundation Extensions */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
@@ -241,19 +184,6 @@
 				980385E42FB3810100632BF4 /* InsiderWebView.xcframework in Embed Frameworks */,
 			);
 			name = "Embed Frameworks";
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		985C7E5F2EBE2AA000FF5A6B /* Embed Foundation Extensions */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = "";
-			dstSubfolderSpec = 13;
-			files = (
-				981B557C2F681567000572AD /* InsiderNotificationContentPods.appex in Embed Foundation Extensions */,
-				985C7EE22EBE321600FF5A6B /* InsiderNotificationServicePods.appex in Embed Foundation Extensions */,
-				21DA77E02FBD2DBD0066C187 /* InsiderLiveActivitiesWidgetPodsExtension.appex in Embed Foundation Extensions */,
-			);
-			name = "Embed Foundation Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		985C7E892EBE2C1F00FF5A6B /* Embed Foundation Extensions */ = {
@@ -320,46 +250,26 @@
 
 /* Begin PBXFileReference section */
 		0111A85685B163D95E3810BB /* ExampleTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ExampleTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		066E9FB916C7CF290C274BF7 /* Pods_ExamplePods.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_ExamplePods.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		21DA77A32FBD2D900066C187 /* InsiderLiveActivitiesWidgetSPMExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = InsiderLiveActivitiesWidgetSPMExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		21DA77A42FBD2D910066C187 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
 		21DA77A62FBD2D910066C187 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
 		21DA77BC2FBD2DA70066C187 /* InsiderLiveActivitiesWidgetCarthageExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = InsiderLiveActivitiesWidgetCarthageExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
-		21DA77D32FBD2DBC0066C187 /* InsiderLiveActivitiesWidgetPodsExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = InsiderLiveActivitiesWidgetPodsExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		21DA864B2FBDF9BE0066C187 /* InsiderLiveActivities.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = InsiderLiveActivities.xcframework; path = Carthage/Build/InsiderLiveActivities.xcframework; sourceTree = "<group>"; };
 		21DA864C2FBDF9BE0066C187 /* InsiderMobile.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = InsiderMobile.xcframework; path = Carthage/Build/InsiderMobile.xcframework; sourceTree = "<group>"; };
-		2452C016F2F8EED68E449DAF /* Pods-ExampleWebViewPods.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ExampleWebViewPods.release.xcconfig"; path = "Target Support Files/Pods-ExampleWebViewPods/Pods-ExampleWebViewPods.release.xcconfig"; sourceTree = "<group>"; };
-		440799A5C8B8D9DBF92C4F38 /* Pods-InsiderNotificationContentPods.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-InsiderNotificationContentPods.release.xcconfig"; path = "Target Support Files/Pods-InsiderNotificationContentPods/Pods-InsiderNotificationContentPods.release.xcconfig"; sourceTree = "<group>"; };
-		4C78A8D5E0A8FB3038165E05 /* Pods-InsiderNotificationServicePods.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-InsiderNotificationServicePods.release.xcconfig"; path = "Target Support Files/Pods-InsiderNotificationServicePods/Pods-InsiderNotificationServicePods.release.xcconfig"; sourceTree = "<group>"; };
-		4D12B2AC8FAAFFE8AECCCED0 /* Pods_InsiderNotificationServicePods.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_InsiderNotificationServicePods.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		62553F5B39DBE88614719160 /* Pods-ExamplePods.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ExamplePods.debug.xcconfig"; path = "Target Support Files/Pods-ExamplePods/Pods-ExamplePods.debug.xcconfig"; sourceTree = "<group>"; };
-		78FF43ED3BA5C2925B4820E4 /* Pods_InsiderLiveActivitiesWidgetPodsExtension.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_InsiderLiveActivitiesWidgetPodsExtension.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		9802E1B32FB373CC00D8D81F /* ExampleWebViewPods.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ExampleWebViewPods.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		980385E92FB3810100632BF4 /* ExampleWebViewCarthage.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ExampleWebViewCarthage.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		981B53DD2F680B47000572AD /* Config.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config.xcconfig; sourceTree = "<group>"; };
 		981B555A2F681530000572AD /* UserNotifications.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UserNotifications.framework; path = System/Library/Frameworks/UserNotifications.framework; sourceTree = SDKROOT; };
 		981B555C2F681531000572AD /* UserNotificationsUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UserNotificationsUI.framework; path = System/Library/Frameworks/UserNotificationsUI.framework; sourceTree = SDKROOT; };
-		981B55702F681567000572AD /* InsiderNotificationContentPods.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = InsiderNotificationContentPods.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		981B60052F6970F6000572AD /* InsiderNotificationContentCarthage.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = InsiderNotificationContentCarthage.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		981B602A2F6979B1000572AD /* InsiderNotificationContentSPM.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = InsiderNotificationContentSPM.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		982907FF2ECCB1380042EBAB /* InsiderWebView.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = InsiderWebView.xcframework; path = Carthage/Build/InsiderWebView.xcframework; sourceTree = "<group>"; };
-		985C7D702EBE24A100FF5A6B /* ExamplePods.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ExamplePods.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		985C7DBC2EBE252400FF5A6B /* ExampleSPM.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ExampleSPM.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		985C7E2D2EBE26DD00FF5A6B /* ExampleCarthage.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ExampleCarthage.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		985C7E7D2EBE2C1F00FF5A6B /* InsiderNotificationServiceCarthage.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = InsiderNotificationServiceCarthage.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		985C7E8A2EBE2C3B00FF5A6B /* InsiderMobileAdvancedNotification.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = InsiderMobileAdvancedNotification.xcframework; path = Carthage/Build/InsiderMobileAdvancedNotification.xcframework; sourceTree = "<group>"; };
-		985C7EDB2EBE321600FF5A6B /* InsiderNotificationServicePods.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = InsiderNotificationServicePods.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		985C7EEB2EBE322B00FF5A6B /* InsiderNotificationServiceSPM.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = InsiderNotificationServiceSPM.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		989E5B552FB3C7A0003FC974 /* ExampleWebViewSPM.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ExampleWebViewSPM.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		98AFD8992EC711AE00EDDD32 /* InsiderGeofence.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; name = InsiderGeofence.xcframework; path = Carthage/Build/InsiderGeofence.xcframework; sourceTree = "<group>"; };
-		A2D514E40A0DC325264312DA /* Pods_ExampleWebViewPods.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_ExampleWebViewPods.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		AAC774E334FBD14C210BEBA4 /* Pods-InsiderLiveActivitiesWidgetPodsExtension.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-InsiderLiveActivitiesWidgetPodsExtension.debug.xcconfig"; path = "Target Support Files/Pods-InsiderLiveActivitiesWidgetPodsExtension/Pods-InsiderLiveActivitiesWidgetPodsExtension.debug.xcconfig"; sourceTree = "<group>"; };
-		B0919D6B71E73CF3BABAB648 /* Pods-InsiderNotificationServicePods.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-InsiderNotificationServicePods.debug.xcconfig"; path = "Target Support Files/Pods-InsiderNotificationServicePods/Pods-InsiderNotificationServicePods.debug.xcconfig"; sourceTree = "<group>"; };
-		B86759A3A70841B43DFF2D75 /* Pods-InsiderNotificationContentPods.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-InsiderNotificationContentPods.debug.xcconfig"; path = "Target Support Files/Pods-InsiderNotificationContentPods/Pods-InsiderNotificationContentPods.debug.xcconfig"; sourceTree = "<group>"; };
-		C2B5AFAF9924B180D9D51ECB /* Pods-ExamplePods.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ExamplePods.release.xcconfig"; path = "Target Support Files/Pods-ExamplePods/Pods-ExamplePods.release.xcconfig"; sourceTree = "<group>"; };
-		F3DB204BA9F4B5C2088B339D /* Pods-ExampleWebViewPods.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ExampleWebViewPods.debug.xcconfig"; path = "Target Support Files/Pods-ExampleWebViewPods/Pods-ExampleWebViewPods.debug.xcconfig"; sourceTree = "<group>"; };
-		F4C0CBE612F2A7EF21446D9E /* Pods-InsiderLiveActivitiesWidgetPodsExtension.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-InsiderLiveActivitiesWidgetPodsExtension.release.xcconfig"; path = "Target Support Files/Pods-InsiderLiveActivitiesWidgetPodsExtension/Pods-InsiderLiveActivitiesWidgetPodsExtension.release.xcconfig"; sourceTree = "<group>"; };
-		FDCF564AB7C8BDD70D5BEAF8 /* Pods_InsiderNotificationContentPods.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_InsiderNotificationContentPods.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -383,16 +293,6 @@
 			);
 			target = 21DA77BB2FBD2DA70066C187 /* InsiderLiveActivitiesWidgetCarthageExtension */;
 		};
-		21DA78642FBD3D2B0066C187 /* Exceptions for "InsiderLiveActivitiesWidget" folder in "InsiderLiveActivitiesWidgetPodsExtension" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				DeliveryLiveActivity.swift,
-				InsiderLiveActivitiesWidgetBundle.swift,
-				MatchLiveActivity.swift,
-				WorkoutLiveActivity.swift,
-			);
-			target = 21DA77D22FBD2DBC0066C187 /* InsiderLiveActivitiesWidgetPodsExtension */;
-		};
 		21DA7B252FBD3E1C0066C187 /* Exceptions for "Shared" folder in "InsiderLiveActivitiesWidgetSPMExtension" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
@@ -411,28 +311,12 @@
 			);
 			target = 21DA77BB2FBD2DA70066C187 /* InsiderLiveActivitiesWidgetCarthageExtension */;
 		};
-		21DA7B272FBD3E1C0066C187 /* Exceptions for "Shared" folder in "InsiderLiveActivitiesWidgetPodsExtension" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Sources/LiveActivitiesAttributes/DeliveryActivityAttributes.swift,
-				Sources/LiveActivitiesAttributes/MatchActivityAttributes.swift,
-				Sources/LiveActivitiesAttributes/WorkoutActivityAttributes.swift,
-			);
-			target = 21DA77D22FBD2DBC0066C187 /* InsiderLiveActivitiesWidgetPodsExtension */;
-		};
 		9802E1942FB3734E00D8D81F /* Exceptions for "Shared" folder in "InsiderNotificationServiceCarthage" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Sources/NotificationService.swift,
 			);
 			target = 985C7E7C2EBE2C1F00FF5A6B /* InsiderNotificationServiceCarthage */;
-		};
-		9802E1952FB3734E00D8D81F /* Exceptions for "Shared" folder in "InsiderNotificationServicePods" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Sources/NotificationService.swift,
-			);
-			target = 985C7EDA2EBE321600FF5A6B /* InsiderNotificationServicePods */;
 		};
 		9802E1962FB3734E00D8D81F /* Exceptions for "Shared" folder in "InsiderNotificationServiceSPM" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
@@ -448,13 +332,6 @@
 			);
 			target = 981B60042F6970F6000572AD /* InsiderNotificationContentCarthage */;
 		};
-		9802E1982FB3734E00D8D81F /* Exceptions for "Shared" folder in "InsiderNotificationContentPods" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Sources/NotificationViewController.swift,
-			);
-			target = 981B556F2F681567000572AD /* InsiderNotificationContentPods */;
-		};
 		9802E1992FB3734E00D8D81F /* Exceptions for "Shared" folder in "InsiderNotificationContentSPM" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
@@ -462,26 +339,12 @@
 			);
 			target = 981B60292F6979B1000572AD /* InsiderNotificationContentSPM */;
 		};
-		9802E1B42FB373CC00D8D81F /* Exceptions for "ExamplePods" folder in "ExampleWebViewPods" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 9802E1A12FB373CC00D8D81F /* ExampleWebViewPods */;
-		};
 		980385F22FB3825C00632BF4 /* Exceptions for "ExampleWebViewCarthage" folder in "ExampleWebViewCarthage" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
 			target = 980385D32FB3810100632BF4 /* ExampleWebViewCarthage */;
-		};
-		981B55802F681567000572AD /* Exceptions for "InsiderNotificationContentPods" folder in "InsiderNotificationContentPods" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 981B556F2F681567000572AD /* InsiderNotificationContentPods */;
 		};
 		981B60152F6970F6000572AD /* Exceptions for "InsiderNotificationContentCarthage" folder in "InsiderNotificationContentCarthage" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
@@ -497,13 +360,6 @@
 			);
 			target = 981B60292F6979B1000572AD /* InsiderNotificationContentSPM */;
 		};
-		985C7D822EBE24A200FF5A6B /* Exceptions for "ExamplePods" folder in "ExamplePods" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 985C7D6F2EBE24A100FF5A6B /* ExamplePods */;
-		};
 		985C7DCF2EBE252500FF5A6B /* Exceptions for "ExampleSPM" folder in "ExampleSPM" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
@@ -517,13 +373,6 @@
 				Info.plist,
 			);
 			target = 985C7E7C2EBE2C1F00FF5A6B /* InsiderNotificationServiceCarthage */;
-		};
-		985C7EE62EBE321600FF5A6B /* Exceptions for "InsiderNotificationServicePods" folder in "InsiderNotificationServicePods" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 985C7EDA2EBE321600FF5A6B /* InsiderNotificationServicePods */;
 		};
 		985C7EF62EBE322B00FF5A6B /* Exceptions for "InsiderNotificationServiceSPM" folder in "InsiderNotificationServiceSPM" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
@@ -547,14 +396,6 @@
 			);
 			target = 985C7E2C2EBE26DD00FF5A6B /* ExampleCarthage */;
 		};
-		989E5F422FB3C8B8003FC974 /* Exceptions for "Shared" folder in "ExamplePods" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Sources/NotificationService.swift,
-				Sources/NotificationViewController.swift,
-			);
-			target = 985C7D6F2EBE24A100FF5A6B /* ExamplePods */;
-		};
 		989E5F432FB3C8B8003FC974 /* Exceptions for "Shared" folder in "ExampleSPM" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
@@ -573,17 +414,6 @@
 				Sources/NotificationViewController.swift,
 			);
 			target = 980385D32FB3810100632BF4 /* ExampleWebViewCarthage */;
-		};
-		989E5F452FB3C8B8003FC974 /* Exceptions for "Shared" folder in "ExampleWebViewPods" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Sources/LiveActivitiesAttributes/DeliveryActivityAttributes.swift,
-				Sources/LiveActivitiesAttributes/MatchActivityAttributes.swift,
-				Sources/LiveActivitiesAttributes/WorkoutActivityAttributes.swift,
-				Sources/NotificationService.swift,
-				Sources/NotificationViewController.swift,
-			);
-			target = 9802E1A12FB373CC00D8D81F /* ExampleWebViewPods */;
 		};
 		989E5F462FB3C8B8003FC974 /* Exceptions for "Shared" folder in "ExampleWebViewSPM" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
@@ -616,16 +446,10 @@
 			path = InsiderLiveActivitiesWidgetCarthage;
 			sourceTree = "<group>";
 		};
-		21DA77D62FBD2DBC0066C187 /* InsiderLiveActivitiesWidgetPods */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = InsiderLiveActivitiesWidgetPods;
-			sourceTree = "<group>";
-		};
 		21DA785F2FBD3D100066C187 /* InsiderLiveActivitiesWidget */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
 				21DA78632FBD3D2B0066C187 /* Exceptions for "InsiderLiveActivitiesWidget" folder in "InsiderLiveActivitiesWidgetCarthageExtension" target */,
-				21DA78642FBD3D2B0066C187 /* Exceptions for "InsiderLiveActivitiesWidget" folder in "InsiderLiveActivitiesWidgetPodsExtension" target */,
 				21DA78622FBD3D2B0066C187 /* Exceptions for "InsiderLiveActivitiesWidget" folder in "InsiderLiveActivitiesWidgetSPMExtension" target */,
 			);
 			path = InsiderLiveActivitiesWidget;
@@ -635,19 +459,14 @@
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
 				989E5F412FB3C8B8003FC974 /* Exceptions for "Shared" folder in "ExampleCarthage" target */,
-				989E5F422FB3C8B8003FC974 /* Exceptions for "Shared" folder in "ExamplePods" target */,
 				989E5F432FB3C8B8003FC974 /* Exceptions for "Shared" folder in "ExampleSPM" target */,
 				989E5F442FB3C8B8003FC974 /* Exceptions for "Shared" folder in "ExampleWebViewCarthage" target */,
-				989E5F452FB3C8B8003FC974 /* Exceptions for "Shared" folder in "ExampleWebViewPods" target */,
 				989E5F462FB3C8B8003FC974 /* Exceptions for "Shared" folder in "ExampleWebViewSPM" target */,
 				9802E1942FB3734E00D8D81F /* Exceptions for "Shared" folder in "InsiderNotificationServiceCarthage" target */,
-				9802E1952FB3734E00D8D81F /* Exceptions for "Shared" folder in "InsiderNotificationServicePods" target */,
 				9802E1962FB3734E00D8D81F /* Exceptions for "Shared" folder in "InsiderNotificationServiceSPM" target */,
 				9802E1972FB3734E00D8D81F /* Exceptions for "Shared" folder in "InsiderNotificationContentCarthage" target */,
-				9802E1982FB3734E00D8D81F /* Exceptions for "Shared" folder in "InsiderNotificationContentPods" target */,
 				9802E1992FB3734E00D8D81F /* Exceptions for "Shared" folder in "InsiderNotificationContentSPM" target */,
 				21DA7B262FBD3E1C0066C187 /* Exceptions for "Shared" folder in "InsiderLiveActivitiesWidgetCarthageExtension" target */,
-				21DA7B272FBD3E1C0066C187 /* Exceptions for "Shared" folder in "InsiderLiveActivitiesWidgetPodsExtension" target */,
 				21DA7B252FBD3E1C0066C187 /* Exceptions for "Shared" folder in "InsiderLiveActivitiesWidgetSPMExtension" target */,
 			);
 			path = Shared;
@@ -658,25 +477,12 @@
 			path = WebView;
 			sourceTree = "<group>";
 		};
-		9802E1A02FB373AE00D8D81F /* ExampleWebViewPods */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = ExampleWebViewPods;
-			sourceTree = "<group>";
-		};
 		980385F02FB3814600632BF4 /* ExampleWebViewCarthage */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
 				980385F22FB3825C00632BF4 /* Exceptions for "ExampleWebViewCarthage" folder in "ExampleWebViewCarthage" target */,
 			);
 			path = ExampleWebViewCarthage;
-			sourceTree = "<group>";
-		};
-		981B55732F681567000572AD /* InsiderNotificationContentPods */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				981B55802F681567000572AD /* Exceptions for "InsiderNotificationContentPods" folder in "InsiderNotificationContentPods" target */,
-			);
-			path = InsiderNotificationContentPods;
 			sourceTree = "<group>";
 		};
 		981B60082F6970F6000572AD /* InsiderNotificationContentCarthage */ = {
@@ -693,15 +499,6 @@
 				981B603A2F6979B1000572AD /* Exceptions for "InsiderNotificationContentSPM" folder in "InsiderNotificationContentSPM" target */,
 			);
 			path = InsiderNotificationContentSPM;
-			sourceTree = "<group>";
-		};
-		985C7D722EBE24A100FF5A6B /* ExamplePods */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				985C7D822EBE24A200FF5A6B /* Exceptions for "ExamplePods" folder in "ExamplePods" target */,
-				9802E1B42FB373CC00D8D81F /* Exceptions for "ExamplePods" folder in "ExampleWebViewPods" target */,
-			);
-			path = ExamplePods;
 			sourceTree = "<group>";
 		};
 		985C7DBD2EBE252400FF5A6B /* ExampleSPM */ = {
@@ -727,14 +524,6 @@
 				985C7E882EBE2C1F00FF5A6B /* Exceptions for "InsiderNotificationServiceCarthage" folder in "InsiderNotificationServiceCarthage" target */,
 			);
 			path = InsiderNotificationServiceCarthage;
-			sourceTree = "<group>";
-		};
-		985C7EDC2EBE321600FF5A6B /* InsiderNotificationServicePods */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				985C7EE62EBE321600FF5A6B /* Exceptions for "InsiderNotificationServicePods" folder in "InsiderNotificationServicePods" target */,
-			);
-			path = InsiderNotificationServicePods;
 			sourceTree = "<group>";
 		};
 		985C7EEC2EBE322B00FF5A6B /* InsiderNotificationServiceSPM */ = {
@@ -790,40 +579,12 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		21DA77D02FBD2DBC0066C187 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				21DA77D52FBD2DBC0066C187 /* SwiftUI.framework in Frameworks */,
-				21DA77D42FBD2DBC0066C187 /* WidgetKit.framework in Frameworks */,
-				BD398E258666FABE2C3B5A32 /* Pods_InsiderLiveActivitiesWidgetPodsExtension.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		9802E1A82FB373CC00D8D81F /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				D8B8208B577434FB69CAED16 /* Pods_ExampleWebViewPods.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		980385D92FB3810100632BF4 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 				CD1006FF962A4F27B826B514 /* InsiderMobile.xcframework in Frameworks */,
 				980385DB2FB3810100632BF4 /* InsiderWebView.xcframework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		981B556D2F681567000572AD /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				981B55722F681567000572AD /* UserNotificationsUI.framework in Frameworks */,
-				981B55712F681567000572AD /* UserNotifications.framework in Frameworks */,
-				CD64D849EE0AF3AA0AFEE056 /* Pods_InsiderNotificationContentPods.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -843,14 +604,6 @@
 			files = (
 				981B602C2F6979B1000572AD /* UserNotificationsUI.framework in Frameworks */,
 				981B602B2F6979B1000572AD /* UserNotifications.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		985C7D6D2EBE24A100FF5A6B /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				922747160C3FC403F702E63E /* Pods_ExamplePods.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -893,14 +646,6 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		985C7ED82EBE321600FF5A6B /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				986A75AC6E455E31ABAA4180 /* Pods_InsiderNotificationServicePods.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		985C7EE82EBE322B00FF5A6B /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -933,24 +678,18 @@
 				98E1C84D2FB372C200E2137B /* Native */,
 				9802E19A2FB3735E00D8D81F /* WebView */,
 				985C7E2E2EBE26DD00FF5A6B /* ExampleCarthage */,
-				985C7D722EBE24A100FF5A6B /* ExamplePods */,
 				985C7DBD2EBE252400FF5A6B /* ExampleSPM */,
 				BB92B662A2504B5C5D0C9B41 /* ExampleTests */,
 				980385F02FB3814600632BF4 /* ExampleWebViewCarthage */,
-				9802E1A02FB373AE00D8D81F /* ExampleWebViewPods */,
 				989E5B592FB3C7D3003FC974 /* ExampleWebViewSPM */,
 				985C7E7E2EBE2C1F00FF5A6B /* InsiderNotificationServiceCarthage */,
-				985C7EDC2EBE321600FF5A6B /* InsiderNotificationServicePods */,
 				985C7EEC2EBE322B00FF5A6B /* InsiderNotificationServiceSPM */,
 				981B60082F6970F6000572AD /* InsiderNotificationContentCarthage */,
-				981B55732F681567000572AD /* InsiderNotificationContentPods */,
 				981B602D2F6979B1000572AD /* InsiderNotificationContentSPM */,
 				21DA77A82FBD2D910066C187 /* InsiderLiveActivitiesWidgetSPM */,
 				21DA77BF2FBD2DA70066C187 /* InsiderLiveActivitiesWidgetCarthage */,
-				21DA77D62FBD2DBC0066C187 /* InsiderLiveActivitiesWidgetPods */,
 				21DA785F2FBD3D100066C187 /* InsiderLiveActivitiesWidget */,
 				985C7D712EBE24A100FF5A6B /* Products */,
-				AA54B0EB10A7C6A19D3B2045 /* Pods */,
 				C906A9F21AE26835A4867ADF /* Frameworks */,
 			);
 			sourceTree = "<group>";
@@ -958,41 +697,19 @@
 		985C7D712EBE24A100FF5A6B /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				985C7D702EBE24A100FF5A6B /* ExamplePods.app */,
 				985C7DBC2EBE252400FF5A6B /* ExampleSPM.app */,
 				985C7E2D2EBE26DD00FF5A6B /* ExampleCarthage.app */,
 				985C7E7D2EBE2C1F00FF5A6B /* InsiderNotificationServiceCarthage.appex */,
-				985C7EDB2EBE321600FF5A6B /* InsiderNotificationServicePods.appex */,
 				985C7EEB2EBE322B00FF5A6B /* InsiderNotificationServiceSPM.appex */,
-				981B55702F681567000572AD /* InsiderNotificationContentPods.appex */,
 				981B60052F6970F6000572AD /* InsiderNotificationContentCarthage.appex */,
 				981B602A2F6979B1000572AD /* InsiderNotificationContentSPM.appex */,
-				9802E1B32FB373CC00D8D81F /* ExampleWebViewPods.app */,
 				980385E92FB3810100632BF4 /* ExampleWebViewCarthage.app */,
 				989E5B552FB3C7A0003FC974 /* ExampleWebViewSPM.app */,
 				21DA77A32FBD2D900066C187 /* InsiderLiveActivitiesWidgetSPMExtension.appex */,
 				21DA77BC2FBD2DA70066C187 /* InsiderLiveActivitiesWidgetCarthageExtension.appex */,
-				21DA77D32FBD2DBC0066C187 /* InsiderLiveActivitiesWidgetPodsExtension.appex */,
 				0111A85685B163D95E3810BB /* ExampleTests.xctest */,
 			);
 			name = Products;
-			sourceTree = "<group>";
-		};
-		AA54B0EB10A7C6A19D3B2045 /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				62553F5B39DBE88614719160 /* Pods-ExamplePods.debug.xcconfig */,
-				C2B5AFAF9924B180D9D51ECB /* Pods-ExamplePods.release.xcconfig */,
-				F3DB204BA9F4B5C2088B339D /* Pods-ExampleWebViewPods.debug.xcconfig */,
-				2452C016F2F8EED68E449DAF /* Pods-ExampleWebViewPods.release.xcconfig */,
-				B86759A3A70841B43DFF2D75 /* Pods-InsiderNotificationContentPods.debug.xcconfig */,
-				440799A5C8B8D9DBF92C4F38 /* Pods-InsiderNotificationContentPods.release.xcconfig */,
-				B0919D6B71E73CF3BABAB648 /* Pods-InsiderNotificationServicePods.debug.xcconfig */,
-				4C78A8D5E0A8FB3038165E05 /* Pods-InsiderNotificationServicePods.release.xcconfig */,
-				AAC774E334FBD14C210BEBA4 /* Pods-InsiderLiveActivitiesWidgetPodsExtension.debug.xcconfig */,
-				F4C0CBE612F2A7EF21446D9E /* Pods-InsiderLiveActivitiesWidgetPodsExtension.release.xcconfig */,
-			);
-			path = Pods;
 			sourceTree = "<group>";
 		};
 		C906A9F21AE26835A4867ADF /* Frameworks */ = {
@@ -1005,13 +722,8 @@
 				985C7E8A2EBE2C3B00FF5A6B /* InsiderMobileAdvancedNotification.xcframework */,
 				981B555A2F681530000572AD /* UserNotifications.framework */,
 				981B555C2F681531000572AD /* UserNotificationsUI.framework */,
-				066E9FB916C7CF290C274BF7 /* Pods_ExamplePods.framework */,
-				A2D514E40A0DC325264312DA /* Pods_ExampleWebViewPods.framework */,
-				FDCF564AB7C8BDD70D5BEAF8 /* Pods_InsiderNotificationContentPods.framework */,
-				4D12B2AC8FAAFFE8AECCCED0 /* Pods_InsiderNotificationServicePods.framework */,
 				21DA77A42FBD2D910066C187 /* WidgetKit.framework */,
 				21DA77A62FBD2D910066C187 /* SwiftUI.framework */,
-				78FF43ED3BA5C2925B4820E4 /* Pods_InsiderLiveActivitiesWidgetPodsExtension.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -1059,55 +771,6 @@
 			productReference = 21DA77BC2FBD2DA70066C187 /* InsiderLiveActivitiesWidgetCarthageExtension.appex */;
 			productType = "com.apple.product-type.app-extension";
 		};
-		21DA77D22FBD2DBC0066C187 /* InsiderLiveActivitiesWidgetPodsExtension */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 21DA77E12FBD2DBD0066C187 /* Build configuration list for PBXNativeTarget "InsiderLiveActivitiesWidgetPodsExtension" */;
-			buildPhases = (
-				3D4706B95A85197C182EDB0B /* [CP] Check Pods Manifest.lock */,
-				21DA77CF2FBD2DBC0066C187 /* Sources */,
-				21DA77D02FBD2DBC0066C187 /* Frameworks */,
-				21DA77D12FBD2DBC0066C187 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				21DA77D62FBD2DBC0066C187 /* InsiderLiveActivitiesWidgetPods */,
-			);
-			name = InsiderLiveActivitiesWidgetPodsExtension;
-			productName = InsiderLiveActivitiesWidgetPodsExtension;
-			productReference = 21DA77D32FBD2DBC0066C187 /* InsiderLiveActivitiesWidgetPodsExtension.appex */;
-			productType = "com.apple.product-type.app-extension";
-		};
-		9802E1A12FB373CC00D8D81F /* ExampleWebViewPods */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 9802E1B02FB373CC00D8D81F /* Build configuration list for PBXNativeTarget "ExampleWebViewPods" */;
-			buildPhases = (
-				D9D6BE3C07EE9173D86A2D4E /* [CP] Check Pods Manifest.lock */,
-				9802E1A72FB373CC00D8D81F /* Sources */,
-				9802E1A82FB373CC00D8D81F /* Frameworks */,
-				9802E1AA2FB373CC00D8D81F /* Resources */,
-				9802E1AB2FB373CC00D8D81F /* Embed Foundation Extensions */,
-				701D935DA129120EFA1054BF /* [CP] Embed Pods Frameworks */,
-				29FB3D73569F340E2479CD69 /* [CP] Copy Pods Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				9802E1A22FB373CC00D8D81F /* PBXTargetDependency */,
-				9802E1A42FB373CC00D8D81F /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				9802E18E2FB372E600D8D81F /* Shared */,
-				9802E19A2FB3735E00D8D81F /* WebView */,
-				985C7D722EBE24A100FF5A6B /* ExamplePods */,
-			);
-			name = ExampleWebViewPods;
-			productName = Example;
-			productReference = 9802E1B32FB373CC00D8D81F /* ExampleWebViewPods.app */;
-			productType = "com.apple.product-type.application";
-		};
 		980385D32FB3810100632BF4 /* ExampleWebViewCarthage */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 980385E62FB3810100632BF4 /* Build configuration list for PBXNativeTarget "ExampleWebViewCarthage" */;
@@ -1133,28 +796,6 @@
 			productName = ExampleCarthage;
 			productReference = 980385E92FB3810100632BF4 /* ExampleWebViewCarthage.app */;
 			productType = "com.apple.product-type.application";
-		};
-		981B556F2F681567000572AD /* InsiderNotificationContentPods */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 981B557D2F681567000572AD /* Build configuration list for PBXNativeTarget "InsiderNotificationContentPods" */;
-			buildPhases = (
-				30E63B1530BBF1F6B7D0C5F0 /* [CP] Check Pods Manifest.lock */,
-				981B556C2F681567000572AD /* Sources */,
-				981B556D2F681567000572AD /* Frameworks */,
-				981B556E2F681567000572AD /* Resources */,
-				695D5706685B9C6C671D5BFE /* [CP] Copy Pods Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				981B55732F681567000572AD /* InsiderNotificationContentPods */,
-			);
-			name = InsiderNotificationContentPods;
-			productName = InsiderNotificationContentPods;
-			productReference = 981B55702F681567000572AD /* InsiderNotificationContentPods.appex */;
-			productType = "com.apple.product-type.app-extension";
 		};
 		981B60042F6970F6000572AD /* InsiderNotificationContentCarthage */ = {
 			isa = PBXNativeTarget;
@@ -1196,35 +837,6 @@
 			productName = InsiderNotificationContentSPM;
 			productReference = 981B602A2F6979B1000572AD /* InsiderNotificationContentSPM.appex */;
 			productType = "com.apple.product-type.app-extension";
-		};
-		985C7D6F2EBE24A100FF5A6B /* ExamplePods */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 985C7D832EBE24A200FF5A6B /* Build configuration list for PBXNativeTarget "ExamplePods" */;
-			buildPhases = (
-				1B3AB12FFC6DE0E3D79EB758 /* [CP] Check Pods Manifest.lock */,
-				985C7D6C2EBE24A100FF5A6B /* Sources */,
-				985C7D6D2EBE24A100FF5A6B /* Frameworks */,
-				985C7D6E2EBE24A100FF5A6B /* Resources */,
-				985C7E5F2EBE2AA000FF5A6B /* Embed Foundation Extensions */,
-				EA1C73C9D4E6D1431683F40B /* [CP] Embed Pods Frameworks */,
-				039FBD84849FFAE79AA02D7F /* [CP] Copy Pods Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				985C7EE12EBE321600FF5A6B /* PBXTargetDependency */,
-				981B557B2F681567000572AD /* PBXTargetDependency */,
-				21DA77DF2FBD2DBD0066C187 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				9802E18E2FB372E600D8D81F /* Shared */,
-				985C7D722EBE24A100FF5A6B /* ExamplePods */,
-				98E1C84D2FB372C200E2137B /* Native */,
-			);
-			name = ExamplePods;
-			productName = Example;
-			productReference = 985C7D702EBE24A100FF5A6B /* ExamplePods.app */;
-			productType = "com.apple.product-type.application";
 		};
 		985C7DBB2EBE252400FF5A6B /* ExampleSPM */ = {
 			isa = PBXNativeTarget;
@@ -1314,28 +926,6 @@
 			name = InsiderNotificationServiceCarthage;
 			productName = InsiderNotificationServiceCarthage;
 			productReference = 985C7E7D2EBE2C1F00FF5A6B /* InsiderNotificationServiceCarthage.appex */;
-			productType = "com.apple.product-type.app-extension";
-		};
-		985C7EDA2EBE321600FF5A6B /* InsiderNotificationServicePods */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 985C7EE32EBE321600FF5A6B /* Build configuration list for PBXNativeTarget "InsiderNotificationServicePods" */;
-			buildPhases = (
-				C10B2AD9CF8806669B5BDFFA /* [CP] Check Pods Manifest.lock */,
-				985C7ED72EBE321600FF5A6B /* Sources */,
-				985C7ED82EBE321600FF5A6B /* Frameworks */,
-				985C7ED92EBE321600FF5A6B /* Resources */,
-				9EA7C4807D0F33CE75E50BD9 /* [CP] Copy Pods Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				985C7EDC2EBE321600FF5A6B /* InsiderNotificationServicePods */,
-			);
-			name = InsiderNotificationServicePods;
-			productName = InsiderNotificationService;
-			productReference = 985C7EDB2EBE321600FF5A6B /* InsiderNotificationServicePods.appex */;
 			productType = "com.apple.product-type.app-extension";
 		};
 		985C7EEA2EBE322B00FF5A6B /* InsiderNotificationServiceSPM */ = {
@@ -1429,20 +1019,11 @@
 					21DA77BB2FBD2DA70066C187 = {
 						CreatedOnToolsVersion = 26.5;
 					};
-					21DA77D22FBD2DBC0066C187 = {
-						CreatedOnToolsVersion = 26.5;
-					};
-					981B556F2F681567000572AD = {
-						CreatedOnToolsVersion = 26.3;
-					};
 					981B60042F6970F6000572AD = {
 						CreatedOnToolsVersion = 26.3;
 					};
 					981B60292F6979B1000572AD = {
 						CreatedOnToolsVersion = 26.3;
-					};
-					985C7D6F2EBE24A100FF5A6B = {
-						CreatedOnToolsVersion = 26.0.1;
 					};
 					985C7DBB2EBE252400FF5A6B = {
 						CreatedOnToolsVersion = 26.0.1;
@@ -1451,9 +1032,6 @@
 						CreatedOnToolsVersion = 26.0.1;
 					};
 					985C7E7C2EBE2C1F00FF5A6B = {
-						CreatedOnToolsVersion = 26.0.1;
-					};
-					985C7EDA2EBE321600FF5A6B = {
 						CreatedOnToolsVersion = 26.0.1;
 					};
 					985C7EEA2EBE322B00FF5A6B = {
@@ -1483,19 +1061,14 @@
 			projectRoot = "";
 			targets = (
 				985C7E2C2EBE26DD00FF5A6B /* ExampleCarthage */,
-				985C7D6F2EBE24A100FF5A6B /* ExamplePods */,
 				985C7DBB2EBE252400FF5A6B /* ExampleSPM */,
 				980385D32FB3810100632BF4 /* ExampleWebViewCarthage */,
-				9802E1A12FB373CC00D8D81F /* ExampleWebViewPods */,
 				989E5B342FB3C7A0003FC974 /* ExampleWebViewSPM */,
 				985C7E7C2EBE2C1F00FF5A6B /* InsiderNotificationServiceCarthage */,
-				985C7EDA2EBE321600FF5A6B /* InsiderNotificationServicePods */,
 				985C7EEA2EBE322B00FF5A6B /* InsiderNotificationServiceSPM */,
 				981B60042F6970F6000572AD /* InsiderNotificationContentCarthage */,
-				981B556F2F681567000572AD /* InsiderNotificationContentPods */,
 				981B60292F6979B1000572AD /* InsiderNotificationContentSPM */,
 				21DA77BB2FBD2DA70066C187 /* InsiderLiveActivitiesWidgetCarthageExtension */,
-				21DA77D22FBD2DBC0066C187 /* InsiderLiveActivitiesWidgetPodsExtension */,
 				21DA77A22FBD2D900066C187 /* InsiderLiveActivitiesWidgetSPMExtension */,
 				D94CB583CE4960CF5EC42D58 /* ExampleTests */,
 			);
@@ -1517,28 +1090,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		21DA77D12FBD2DBC0066C187 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		9802E1AA2FB373CC00D8D81F /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		980385DD2FB3810100632BF4 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		981B556E2F681567000572AD /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -1553,13 +1105,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		981B60282F6979B1000572AD /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		985C7D6E2EBE24A100FF5A6B /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -1581,13 +1126,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		985C7E7B2EBE2C1F00FF5A6B /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		985C7ED92EBE321600FF5A6B /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -1617,245 +1155,6 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
-/* Begin PBXShellScriptBuildPhase section */
-		039FBD84849FFAE79AA02D7F /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-ExamplePods/Pods-ExamplePods-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			inputPaths = (
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-ExamplePods/Pods-ExamplePods-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ExamplePods/Pods-ExamplePods-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		1B3AB12FFC6DE0E3D79EB758 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-ExamplePods-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		29FB3D73569F340E2479CD69 /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-ExampleWebViewPods/Pods-ExampleWebViewPods-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			inputPaths = (
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-ExampleWebViewPods/Pods-ExampleWebViewPods-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ExampleWebViewPods/Pods-ExampleWebViewPods-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		30E63B1530BBF1F6B7D0C5F0 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-InsiderNotificationContentPods-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		3D4706B95A85197C182EDB0B /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-InsiderLiveActivitiesWidgetPodsExtension-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		695D5706685B9C6C671D5BFE /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-InsiderNotificationContentPods/Pods-InsiderNotificationContentPods-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			inputPaths = (
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-InsiderNotificationContentPods/Pods-InsiderNotificationContentPods-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-InsiderNotificationContentPods/Pods-InsiderNotificationContentPods-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		701D935DA129120EFA1054BF /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-ExampleWebViewPods/Pods-ExampleWebViewPods-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			inputPaths = (
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-ExampleWebViewPods/Pods-ExampleWebViewPods-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ExampleWebViewPods/Pods-ExampleWebViewPods-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		9EA7C4807D0F33CE75E50BD9 /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-InsiderNotificationServicePods/Pods-InsiderNotificationServicePods-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			inputPaths = (
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-InsiderNotificationServicePods/Pods-InsiderNotificationServicePods-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-InsiderNotificationServicePods/Pods-InsiderNotificationServicePods-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		C10B2AD9CF8806669B5BDFFA /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-InsiderNotificationServicePods-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		D9D6BE3C07EE9173D86A2D4E /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-ExampleWebViewPods-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		EA1C73C9D4E6D1431683F40B /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-ExamplePods/Pods-ExamplePods-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			inputPaths = (
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-ExamplePods/Pods-ExamplePods-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ExamplePods/Pods-ExamplePods-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
-
 /* Begin PBXSourcesBuildPhase section */
 		21DA779F2FBD2D900066C187 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
@@ -1871,13 +1170,6 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		21DA77CF2FBD2DBC0066C187 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		7950AC520D60455D9BE31A3D /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -1885,21 +1177,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		9802E1A72FB373CC00D8D81F /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		980385D82FB3810100632BF4 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		981B556C2F681567000572AD /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -1914,13 +1192,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		981B60262F6979B1000572AD /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		985C7D6C2EBE24A100FF5A6B /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -1942,13 +1213,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		985C7E792EBE2C1F00FF5A6B /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		985C7ED72EBE321600FF5A6B /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -1987,21 +1251,6 @@
 			target = 21DA77BB2FBD2DA70066C187 /* InsiderLiveActivitiesWidgetCarthageExtension */;
 			targetProxy = 21DA77C72FBD2DA80066C187 /* PBXContainerItemProxy */;
 		};
-		21DA77DF2FBD2DBD0066C187 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 21DA77D22FBD2DBC0066C187 /* InsiderLiveActivitiesWidgetPodsExtension */;
-			targetProxy = 21DA77DE2FBD2DBD0066C187 /* PBXContainerItemProxy */;
-		};
-		9802E1A22FB373CC00D8D81F /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 985C7EDA2EBE321600FF5A6B /* InsiderNotificationServicePods */;
-			targetProxy = 9802E1A32FB373CC00D8D81F /* PBXContainerItemProxy */;
-		};
-		9802E1A42FB373CC00D8D81F /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 981B556F2F681567000572AD /* InsiderNotificationContentPods */;
-			targetProxy = 9802E1A52FB373CC00D8D81F /* PBXContainerItemProxy */;
-		};
 		980385D42FB3810100632BF4 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 985C7E7C2EBE2C1F00FF5A6B /* InsiderNotificationServiceCarthage */;
@@ -2011,11 +1260,6 @@
 			isa = PBXTargetDependency;
 			target = 981B60042F6970F6000572AD /* InsiderNotificationContentCarthage */;
 			targetProxy = 980385D72FB3810100632BF4 /* PBXContainerItemProxy */;
-		};
-		981B557B2F681567000572AD /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 981B556F2F681567000572AD /* InsiderNotificationContentPods */;
-			targetProxy = 981B557A2F681567000572AD /* PBXContainerItemProxy */;
 		};
 		981B60102F6970F6000572AD /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
@@ -2031,11 +1275,6 @@
 			isa = PBXTargetDependency;
 			target = 985C7E7C2EBE2C1F00FF5A6B /* InsiderNotificationServiceCarthage */;
 			targetProxy = 985C7E822EBE2C1F00FF5A6B /* PBXContainerItemProxy */;
-		};
-		985C7EE12EBE321600FF5A6B /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 985C7EDA2EBE321600FF5A6B /* InsiderNotificationServicePods */;
-			targetProxy = 985C7EE02EBE321600FF5A6B /* PBXContainerItemProxy */;
 		};
 		985C7EF12EBE322B00FF5A6B /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
@@ -2199,80 +1438,6 @@
 			};
 			name = Release;
 		};
-		21DA77E22FBD2DBD0066C187 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = AAC774E334FBD14C210BEBA4 /* Pods-InsiderLiveActivitiesWidgetPodsExtension.debug.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
-				CODE_SIGN_ENTITLEMENTS = InsiderLiveActivitiesWidgetPods/InsiderLiveActivitiesWidgetPods.entitlements;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 276CUFK954;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = InsiderLiveActivitiesWidget/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = InsiderLiveActivitiesWidgetPods;
-				INFOPLIST_KEY_NSHumanReadableCopyright = "";
-				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@executable_path/../../Frameworks",
-				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.useinsider.demo.external.InsiderLiveActivitiesWidget;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SKIP_INSTALL = YES;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-				SUPPORTS_MACCATALYST = NO;
-				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 1;
-			};
-			name = Debug;
-		};
-		21DA77E32FBD2DBD0066C187 /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = F4C0CBE612F2A7EF21446D9E /* Pods-InsiderLiveActivitiesWidgetPodsExtension.release.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
-				CODE_SIGN_ENTITLEMENTS = InsiderLiveActivitiesWidgetPods/InsiderLiveActivitiesWidgetPods.entitlements;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 276CUFK954;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = InsiderLiveActivitiesWidget/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = InsiderLiveActivitiesWidgetPods;
-				INFOPLIST_KEY_NSHumanReadableCopyright = "";
-				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@executable_path/../../Frameworks",
-				);
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.useinsider.demo.external.InsiderLiveActivitiesWidget;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SKIP_INSTALL = YES;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-				SUPPORTS_MACCATALYST = NO;
-				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = 1;
-			};
-			name = Release;
-		};
 		4742EAED35FFCDA98EC13C77 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -2293,92 +1458,6 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				TARGETED_DEVICE_FAMILY = 1;
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ExampleSPM.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ExampleSPM";
-			};
-			name = Release;
-		};
-		9802E1B12FB373CC00D8D81F /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = F3DB204BA9F4B5C2088B339D /* Pods-ExampleWebViewPods.debug.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = ExampleWebViewPods/ExampleWebViewPods.entitlements;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = 276CUFK954;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = ExampleWebViewPods/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = InsiderOne;
-				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
-				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "InsiderOne needs your location information to monitor geofence updates.";
-				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "InsiderOne needs your location information to monitor geofence updates.";
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = WebView;
-				INFOPLIST_KEY_UIRequiresFullScreen = YES;
-				INFOPLIST_KEY_UIStatusBarHidden = NO;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.useinsider.demo.external;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-				SUPPORTS_MACCATALYST = NO;
-				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				TARGETED_DEVICE_FAMILY = 1;
-			};
-			name = Debug;
-		};
-		9802E1B22FB373CC00D8D81F /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 2452C016F2F8EED68E449DAF /* Pods-ExampleWebViewPods.release.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = ExampleWebViewPods/ExampleWebViewPods.entitlements;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = 276CUFK954;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = ExampleWebViewPods/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = InsiderOne;
-				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
-				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "InsiderOne needs your location information to monitor geofence updates.";
-				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "InsiderOne needs your location information to monitor geofence updates.";
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = WebView;
-				INFOPLIST_KEY_UIRequiresFullScreen = YES;
-				INFOPLIST_KEY_UIStatusBarHidden = NO;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.useinsider.demo.external;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-				SUPPORTS_MACCATALYST = NO;
-				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Release;
 		};
@@ -2450,72 +1529,6 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.useinsider.demo.external;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-				SUPPORTS_MACCATALYST = NO;
-				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				TARGETED_DEVICE_FAMILY = 1;
-			};
-			name = Release;
-		};
-		981B557E2F681567000572AD /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = B86759A3A70841B43DFF2D75 /* Pods-InsiderNotificationContentPods.debug.xcconfig */;
-			buildSettings = {
-				CODE_SIGN_ENTITLEMENTS = InsiderNotificationContentPods/InsiderNotificationContentPods.entitlements;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = 276CUFK954;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = InsiderNotificationContentPods/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = InsiderNotificationContentPods;
-				INFOPLIST_KEY_NSHumanReadableCopyright = "";
-				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@executable_path/../../Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.useinsider.demo.external.InsiderNotificationContent;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SKIP_INSTALL = YES;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-				SUPPORTS_MACCATALYST = NO;
-				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				TARGETED_DEVICE_FAMILY = 1;
-			};
-			name = Debug;
-		};
-		981B557F2F681567000572AD /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 440799A5C8B8D9DBF92C4F38 /* Pods-InsiderNotificationContentPods.release.xcconfig */;
-			buildSettings = {
-				CODE_SIGN_ENTITLEMENTS = InsiderNotificationContentPods/InsiderNotificationContentPods.entitlements;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = 276CUFK954;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = InsiderNotificationContentPods/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = InsiderNotificationContentPods;
-				INFOPLIST_KEY_NSHumanReadableCopyright = "";
-				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@executable_path/../../Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.useinsider.demo.external.InsiderNotificationContent;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SKIP_INSTALL = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;
@@ -2640,96 +1653,6 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.useinsider.demo.external.InsiderNotificationContent;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-				SUPPORTS_MACCATALYST = NO;
-				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				TARGETED_DEVICE_FAMILY = 1;
-			};
-			name = Release;
-		};
-		985C7D842EBE24A200FF5A6B /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 62553F5B39DBE88614719160 /* Pods-ExamplePods.debug.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = ExamplePods/ExamplePods.entitlements;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = 276CUFK954;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = ExamplePods/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = InsiderOne;
-				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
-				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "InsiderOne needs your location information to monitor geofence updates.";
-				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "InsiderOne needs your location information to monitor geofence updates.";
-				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
-				INFOPLIST_KEY_NSSupportsLiveActivitiesFrequentUpdates = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Native;
-				INFOPLIST_KEY_UIRequiresFullScreen = YES;
-				INFOPLIST_KEY_UIStatusBarHidden = NO;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.useinsider.demo.external;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-				SUPPORTS_MACCATALYST = NO;
-				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				TARGETED_DEVICE_FAMILY = 1;
-			};
-			name = Debug;
-		};
-		985C7D852EBE24A200FF5A6B /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = C2B5AFAF9924B180D9D51ECB /* Pods-ExamplePods.release.xcconfig */;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_ENTITLEMENTS = ExamplePods/ExamplePods.entitlements;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = 276CUFK954;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = ExamplePods/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = InsiderOne;
-				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
-				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
-				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "InsiderOne needs your location information to monitor geofence updates.";
-				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "InsiderOne needs your location information to monitor geofence updates.";
-				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
-				INFOPLIST_KEY_NSSupportsLiveActivitiesFrequentUpdates = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Native;
-				INFOPLIST_KEY_UIRequiresFullScreen = YES;
-				INFOPLIST_KEY_UIStatusBarHidden = NO;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.useinsider.demo.external;
-				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;
@@ -3107,72 +2030,6 @@
 			};
 			name = Release;
 		};
-		985C7EE42EBE321600FF5A6B /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = B0919D6B71E73CF3BABAB648 /* Pods-InsiderNotificationServicePods.debug.xcconfig */;
-			buildSettings = {
-				CODE_SIGN_ENTITLEMENTS = InsiderNotificationServicePods/InsiderNotificationServicePods.entitlements;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = 276CUFK954;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = InsiderNotificationServicePods/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = InsiderOne;
-				INFOPLIST_KEY_NSHumanReadableCopyright = "";
-				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@executable_path/../../Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.useinsider.demo.external.InsiderNotificationService;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SKIP_INSTALL = YES;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-				SUPPORTS_MACCATALYST = NO;
-				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				TARGETED_DEVICE_FAMILY = 1;
-			};
-			name = Debug;
-		};
-		985C7EE52EBE321600FF5A6B /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 4C78A8D5E0A8FB3038165E05 /* Pods-InsiderNotificationServicePods.release.xcconfig */;
-			buildSettings = {
-				CODE_SIGN_ENTITLEMENTS = InsiderNotificationServicePods/InsiderNotificationServicePods.entitlements;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = 276CUFK954;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = InsiderNotificationServicePods/Info.plist;
-				INFOPLIST_KEY_CFBundleDisplayName = InsiderOne;
-				INFOPLIST_KEY_NSHumanReadableCopyright = "";
-				IPHONEOS_DEPLOYMENT_TARGET = 17.6;
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-					"@executable_path/../../Frameworks",
-				);
-				PRODUCT_BUNDLE_IDENTIFIER = com.useinsider.demo.external.InsiderNotificationService;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SKIP_INSTALL = YES;
-				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-				SUPPORTS_MACCATALYST = NO;
-				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SWIFT_APPROACHABLE_CONCURRENCY = YES;
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				TARGETED_DEVICE_FAMILY = 1;
-			};
-			name = Release;
-		};
 		985C7EF42EBE322B00FF5A6B /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -3361,38 +2218,11 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		21DA77E12FBD2DBD0066C187 /* Build configuration list for PBXNativeTarget "InsiderLiveActivitiesWidgetPodsExtension" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				21DA77E22FBD2DBD0066C187 /* Debug */,
-				21DA77E32FBD2DBD0066C187 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		9802E1B02FB373CC00D8D81F /* Build configuration list for PBXNativeTarget "ExampleWebViewPods" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				9802E1B12FB373CC00D8D81F /* Debug */,
-				9802E1B22FB373CC00D8D81F /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
 		980385E62FB3810100632BF4 /* Build configuration list for PBXNativeTarget "ExampleWebViewCarthage" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				980385E72FB3810100632BF4 /* Debug */,
 				980385E82FB3810100632BF4 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		981B557D2F681567000572AD /* Build configuration list for PBXNativeTarget "InsiderNotificationContentPods" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				981B557E2F681567000572AD /* Debug */,
-				981B557F2F681567000572AD /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -3424,15 +2254,6 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		985C7D832EBE24A200FF5A6B /* Build configuration list for PBXNativeTarget "ExamplePods" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				985C7D842EBE24A200FF5A6B /* Debug */,
-				985C7D852EBE24A200FF5A6B /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
 		985C7DD02EBE252500FF5A6B /* Build configuration list for PBXNativeTarget "ExampleSPM" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -3456,15 +2277,6 @@
 			buildConfigurations = (
 				985C7E862EBE2C1F00FF5A6B /* Debug */,
 				985C7E872EBE2C1F00FF5A6B /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		985C7EE32EBE321600FF5A6B /* Build configuration list for PBXNativeTarget "InsiderNotificationServicePods" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				985C7EE42EBE321600FF5A6B /* Debug */,
-				985C7EE52EBE321600FF5A6B /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

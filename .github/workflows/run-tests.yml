@@ -52,9 +52,6 @@ jobs:
       CARTHAGE_SCHEMES: |
         ExampleCarthage
         ExampleWebViewCarthage
-      PODS_SCHEMES: |
-        ExamplePods
-        ExampleWebViewPods
     steps:
       - uses: actions/checkout@v7
 
@@ -100,14 +97,5 @@ jobs:
           fi
           echo "::endgroup::"
           build Carthage "$CARTHAGE_SCHEMES"
-
-          echo "::group::pod install"
-          if { command -v pod >/dev/null || brew install cocoapods; } && pod install; then
-            report "pod install" passed
-          else
-            report "pod install" FAILED
-          fi
-          echo "::endgroup::"
-          build CocoaPods "$PODS_SCHEMES"
 
           exit $((failures > 0))

@@ -1,6 +1,6 @@
 # Insider iOS SDKs Example
 
-[![CocoaPods compatible](https://img.shields.io/cocoapods/v/InsiderMobile.svg?label=InsiderMobile)](https://cocoapods.org/pods/InsiderMobile) [![CocoaPods compatible](https://img.shields.io/cocoapods/v/InsiderMobileAdvancedNotification.svg?label=InsiderMobileAdvancedNotification)](https://cocoapods.org/pods/InsiderMobileAdvancedNotification) [![CocoaPods compatible](https://img.shields.io/cocoapods/v/InsiderGeofence.svg?label=InsiderGeofence)](https://cocoapods.org/pods/InsiderGeofence) [![CocoaPods compatible](https://img.shields.io/cocoapods/v/InsiderWebView.svg?label=InsiderWebView)](https://cocoapods.org/pods/InsiderWebView) [![Swift Package Manager](https://img.shields.io/github/v/release/useinsider/Insider-iOS-SDK?label=SwiftPM&sort=semver&color=red)](https://github.com/useinsider/Insider-iOS-SDK/releases/latest) [![Carthage compatible](https://img.shields.io/badge/Carthage-compatible-4BC51D.svg?style=flat)](https://github.com/Carthage/Carthage)
+[![Swift Package Manager](https://img.shields.io/github/v/release/useinsider/Insider-iOS-SDK?label=SwiftPM&sort=semver&color=red)](https://github.com/useinsider/Insider-iOS-SDK/releases/latest) [![Carthage compatible](https://img.shields.io/badge/Carthage-compatible-4BC51D.svg?style=flat)](https://github.com/Carthage/Carthage)
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/47c3c8d8-9d33-40dd-938f-bc276ea7d560" width="400">
@@ -12,7 +12,9 @@
   <a href="LICENSE">MIT License</a>
 </p>
 
-This project demonstrates how to integrate the [Insider iOS SDK](https://academy.insiderone.com/docs/ios-integration) into a Swift application using **Swift Package Manager**, **CocoaPods**, or **Carthage**. It includes a fully working example with push notification extensions, Live Activities, and all major SDK features.
+This project demonstrates how to integrate the [Insider iOS SDK](https://academy.insiderone.com/docs/ios-integration) into a Swift application using **Swift Package Manager** or **Carthage**. It includes a fully working example with push notification extensions, Live Activities, and all major SDK features.
+
+> **Note:** This demo no longer includes a CocoaPods example: CocoaPods trunk became read-only on December 2, 2026. Use Swift Package Manager or Carthage.
 
 ## Requirements
 
@@ -24,7 +26,7 @@ This project demonstrates how to integrate the [Insider iOS SDK](https://academy
 
 ## Project Structure
 
-The project ships **two flavors** of the example app — one for the classic native SDK (`InsiderMobile` + `InsiderGeofence`), and one for the `InsiderWebView` SDK — each provided as three schemes (SPM, CocoaPods, Carthage). Shared code is split into per-flavor directories that are wired into every target via Xcode's *file-system synchronized groups*.
+The project ships **two flavors** of the example app — one for the classic native SDK (`InsiderMobile` + `InsiderGeofence`), and one for the `InsiderWebView` SDK — each provided as two schemes (SPM, Carthage). Shared code is split into per-flavor directories that are wired into every target via Xcode's *file-system synchronized groups*.
 
 ```
 Shared/                              # Used by every app target
@@ -37,7 +39,7 @@ Shared/                              # Used by every app target
     ├── Assets.xcassets
     └── Base.lproj/LaunchScreen.storyboard
 
-Native/                              # Used by Example{SPM,Pods,Carthage}
+Native/                              # Used by Example{SPM,Carthage}
 ├── Sources/
 │   ├── Actions/                     # SDK feature implementations
 │   ├── LiveActivities/              # Live Activity SDK calls + in-app logger
@@ -48,25 +50,23 @@ Native/                              # Used by Example{SPM,Pods,Carthage}
     └── Fonts/{Figtree,RedHatDisplay}
 
 Shared/Sources/LiveActivitiesAttributes/   # ActivityKit attribute models (shared with the widget)
-InsiderLiveActivitiesWidget{,SPM,Pods,Carthage}/  # Widget extension (SwiftUI Live Activity UI) per integration
+InsiderLiveActivitiesWidget{,SPM,Carthage}/  # Widget extension (SwiftUI Live Activity UI) per integration
 
-WebView/                             # Used by ExampleWebView{SPM,Pods,Carthage}
+WebView/                             # Used by ExampleWebView{SPM,Carthage}
 ├── Sources/MainViewController.swift
 └── Resources/{index.html, WebView.storyboard}
 
-Example{SPM,Pods,Carthage}/          # Per-target Info.plist + entitlements
-ExampleWebView{SPM,Pods,Carthage}/   # Per-target Info.plist + entitlements
-InsiderNotificationService{SPM,Pods,Carthage}/
-InsiderNotificationContent{SPM,Pods,Carthage}/
+Example{SPM,Carthage}/          # Per-target Info.plist + entitlements
+ExampleWebView{SPM,Carthage}/   # Per-target Info.plist + entitlements
+InsiderNotificationService{SPM,Carthage}/
+InsiderNotificationContent{SPM,Carthage}/
 ```
 
 | Scheme | Dependency Manager | Flavor | SDKs |
 |---|---|---|---|
 | `ExampleSPM` | Swift Package Manager | Native | InsiderMobile, InsiderGeofence, InsiderMobileAdvancedNotification, InsiderLiveActivities |
-| `ExamplePods` | CocoaPods | Native | InsiderMobile, InsiderGeofence, InsiderMobileAdvancedNotification, InsiderLiveActivities |
 | `ExampleCarthage` | Carthage | Native | InsiderMobile, InsiderGeofence, InsiderMobileAdvancedNotification, InsiderLiveActivities |
 | `ExampleWebViewSPM` | Swift Package Manager | WebView | InsiderMobile, InsiderWebView |
-| `ExampleWebViewPods` | CocoaPods | WebView | InsiderMobile, InsiderWebView |
 | `ExampleWebViewCarthage` | Carthage | WebView | InsiderMobile, InsiderWebView |
 
 All targets live in `Example.xcworkspace`. Each native scheme has its own **Notification Service** and **Notification Content** extension targets.
@@ -105,47 +105,6 @@ If you are integrating the SDK into your own project, add the package in Xcode a
 > **Important:** When adding the **Insider-iOS-SDK** package, you must add **all SDKs** (including `InsiderMobileAdvancedNotification`) to the **main app target** (e.g. `ExampleSPM`), not to the service or content extension targets.
 >
 > <img width="600" src="https://github.com/user-attachments/assets/6d85de85-297a-466e-a873-b0353568f5cf" />
-
-</details>
-
-<details>
-<summary><strong>CocoaPods</strong></summary>
-
-```bash
-pod install
-```
-
-Open `Example.xcworkspace` and select the **ExamplePods** scheme.
-
-The `Podfile` includes:
-
-```ruby
-platform :ios, '16.1'
-use_frameworks!
-
-target 'ExamplePods' do
-  pod 'InsiderMobile'
-  pod 'InsiderGeofence'
-end
-
-target 'ExampleWebViewPods' do
-  pod 'InsiderMobile'
-  pod 'InsiderWebView'
-end
-
-target 'InsiderNotificationServicePods' do
-  pod 'InsiderMobileAdvancedNotification'
-end
-
-target 'InsiderNotificationContentPods' do
-  pod 'InsiderMobileAdvancedNotification'
-end
-
-target 'InsiderLiveActivitiesWidgetPodsExtension' do
-  pod 'InsiderMobile'
-  pod 'InsiderLiveActivities'
-end
-```
 
 </details>
 
@@ -319,33 +278,13 @@ The Notification Content Extension's `Info.plist` must include the following ent
 
 ### Notification Content Extension - Storyboard Setup
 
-#### CocoaPods
-
-CocoaPods copies `InsiderInterface.storyboard` from the SDK into your build automatically. However, the storyboard's view controller does not have a **Module** set by default, which means the `NotificationViewController` class will not be resolved at runtime.
-
-After running `pod install`, you need to configure it manually:
-
-1. Open `Pods/InsiderMobileAdvancedNotification/Resources/InsiderInterface.storyboard` in Xcode:
-
-   <img width="292" height="354" src="https://github.com/user-attachments/assets/ca016c1f-0fb2-4403-b67f-bd676eaebff0" />
-
-2. Select the **Notification View Controller** scene.
-3. In the **Identity Inspector**, set:
-   - **Class**: `NotificationViewController`
-   - **Module**: Your Notification Content Extension target name (e.g. `InsiderNotificationContentPods`)
-   - Keep **Inherit Module From Target** unchecked
-
-> **Important:** Running `pod install` may reset the storyboard to its original state. You may need to re-apply this change after each `pod install`.
-
-#### Swift Package Manager & Carthage
-
-Unlike CocoaPods, SPM and Carthage do not automatically provide the `InsiderInterface.storyboard` file. You need to create it manually in your Notification Content Extension target.
+SPM and Carthage do not automatically provide the `InsiderInterface.storyboard` file. You need to create it manually in your Notification Content Extension target.
 
 Copy the `InsiderInterface.storyboard` from this project (e.g. `InsiderNotificationContentSPM/InsiderInterface.storyboard`) into your Notification Content Extension target, then open it in Xcode and check the **Inherit Module From Target** box field in the **Identity Inspector** to match your target name.
 
 ## Live Activities
 
-The native `Example{SPM,Pods,Carthage}` schemes demonstrate **Live Activities** driven by Insider via the `InsiderLiveActivities` SDK. Tap **Live Activities** in the demo app to start, update, and end three sample activities — **Delivery**, **Workout**, and **Match** — and watch the log output for each SDK call.
+The native `Example{SPM,Carthage}` schemes demonstrate **Live Activities** driven by Insider via the `InsiderLiveActivities` SDK. Tap **Live Activities** in the demo app to start, update, and end three sample activities — **Delivery**, **Workout**, and **Match** — and watch the log output for each SDK call.
 
 The feature is split across three places:
 
@@ -359,7 +298,7 @@ Native/Sources/LiveActivities/             # Used by the app target only
 ├── LiveActivitiesActions.swift            # Thin wrapper over Insider.liveActivities + ActivityKit
 └── AppLogger.swift                        # In-app logger for SDK call results
 
-InsiderLiveActivitiesWidget{,SPM,Pods,Carthage}/  # Widget extension — SwiftUI Live Activity UI
+InsiderLiveActivitiesWidget{,SPM,Carthage}/  # Widget extension — SwiftUI Live Activity UI
 ```
 
 ### 1. Define the Activity attributes
@@ -442,7 +381,7 @@ struct InsiderLiveActivitiesWidgetBundle: WidgetBundle {
 
 ## InsiderWebView
 
-The `ExampleWebView{SPM,Pods,Carthage}` schemes demonstrate the `InsiderWebView` SDK. The whole demo lives in `WebView/`:
+The `ExampleWebView{SPM,Carthage}` schemes demonstrate the `InsiderWebView` SDK. The whole demo lives in `WebView/`:
 
 ```
 WebView/
