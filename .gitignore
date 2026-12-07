@@ -13,12 +13,6 @@ xcuserdata/
 Example.xcworkspace/xcshareddata/swiftpm/Package.resolved
 Example.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved
 
-# CocoaPods
-Pods/
-!Podfile
-!Podfile.local
-Podfile.lock
-
 # Carthage
 Carthage/Build/
 Carthage/Checkouts/
