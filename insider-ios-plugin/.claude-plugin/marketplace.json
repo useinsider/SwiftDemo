@@ -1,0 +1,12 @@
+{
+  "name": "insider-sdk-integration-skills-ios",
+  "description": "Insider One iOS SDK integration skills for Claude Code",
+  "owner": { "name": "Insider One Mobile SDK Integration" },
+  "plugins": [
+    {
+      "name": "insider-ios",
+      "source": "./",
+      "description": "Audit and set up Insider One iOS SDK push integrations (rich push, carousel) in Xcode projects."
+    }
+  ]
+}

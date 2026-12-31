@@ -1,0 +1,8 @@
+{
+  "name": "insider-ios",
+  "displayName": "Insider iOS",
+  "version": "1.0.0",
+  "description": "Audit and set up Insider iOS SDK push integrations (rich push, carousel) in Xcode projects.",
+  "author": { "name": "Insider One Mobile SDK Integration" },
+  "keywords": ["insider", "ios", "push", "xcode", "audit"]
+}
