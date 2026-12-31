@@ -1,0 +1,31 @@
+platform :ios, '__IOS_VERSION__'
+use_frameworks!
+
+target '__APP_TARGET__' do
+  pod 'InsiderMobile'
+end
+
+target '__SERVICE_TARGET__' do
+  pod 'InsiderMobileAdvancedNotification'
+end
+
+target '__CONTENT_TARGET__' do
+  pod 'InsiderMobileAdvancedNotification'
+end
+
+post_install do |installer|
+  # Recent Xcode versions reject the pods' own (older) minimum iOS versions.
+  installer.pods_project.targets.each do |target|
+    target.build_configurations.each do |config|
+      config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '__IOS_VERSION__'
+    end
+  end
+
+  # Insider: point InsiderInterface.storyboard at the content extension module after every install.
+  Dir.glob(File.join(installer.sandbox.root.to_s, 'InsiderMobileAdvancedNotification', '**', 'InsiderInterface.storyboard')).each do |storyboard|
+    source = File.read(storyboard)
+    patched = source.sub(/customClass="NotificationViewController"( customModule="[^"]*")?( customModuleProvider="target")?/,
+                         'customClass="NotificationViewController" customModule="__CONTENT_TARGET__"')
+    File.write(storyboard, patched) unless patched == source
+  end
+end
